@@ -1,0 +1,21 @@
+# Cursor IDE
+.cursor/
+
+# Secrets — never commit
+.env
+.env.local
+.env.production
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/_data/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+npm-debug.log*
+.DS_Store
